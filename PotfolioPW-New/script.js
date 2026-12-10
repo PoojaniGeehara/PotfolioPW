@@ -177,11 +177,11 @@ document.addEventListener('DOMContentLoaded', () => {
   if (typedOutput && typeof Typed !== 'undefined') {
     new Typed('#typed-output', {
       strings: [
-        'Software Quality Assurance (SQA) Intern',
-        'Manual Testing & Test Case Specialist',
-        'Computing & Information Systems Undergrad',
-        'Frontend Developer (React / Next.js)',
-        'API & Automation Testing Enthusiast'
+        'Software & Web Development',
+        'Frontend Engineering (React / Next.js)',
+        'Software Quality & Reliability',
+        'UI/UX & User-Centered Design',
+        'Databases & Systems Problem Solving'
       ],
       typeSpeed: 55,
       backSpeed: 30,
@@ -191,7 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
       smartBackspace: true
     });
   } else if (typedOutput) {
-    typedOutput.textContent = 'Information Systems Undergraduate & Web Developer';
+    typedOutput.textContent = 'Software, Web & Quality Engineering';
   }
 
   // =========================================================================
@@ -390,8 +390,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const filter = btn.getAttribute('data-filter');
 
       projectCards.forEach((card) => {
-        const category = card.getAttribute('data-category');
-        if (filter === 'all' || category === filter) {
+        const categories = (card.getAttribute('data-category') || '').split(/\s+/);
+        if (filter === 'all' || categories.includes(filter)) {
           card.classList.remove('hidden');
         } else {
           card.classList.add('hidden');
