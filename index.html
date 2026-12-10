@@ -136,13 +136,13 @@
           </h1>
 
           <div class="typewriter-container">
-            <span class="typewriter-prefix">Passionate about: </span>
+            <span class="typewriter-prefix">Focused on: </span>
             <span class="typewriter-text" id="typed-output"></span>
           </div>
 
           <p class="hero-description">
             BSc (Hons) in Computing and Information Systems undergraduate at <strong>Sabaragamuwa University of Sri Lanka</strong>. 
-            Passionate about building scalable web applications, crafting intuitive user experiences, engineering clean code, 
+            Passionate about building scalable web applications, crafting intuitive user experiences, uncovering data-driven insights, 
             and ensuring software reliability to deliver impactful digital solutions.
           </p>
 
@@ -244,7 +244,7 @@
           <div class="stat-card">
             <div class="stat-icon"><i class='bx bx-folder-check'></i></div>
             <div class="stat-data">
-              <div class="counter-wrap"><h3 class="counter" data-target="4">0</h3><span class="stat-suffix">+</span></div>
+              <div class="counter-wrap"><h3 class="counter" data-target="6">0</h3><span class="stat-suffix">+</span></div>
               <p>Hands-on Projects</p>
             </div>
           </div>
@@ -341,12 +341,6 @@
                 I bring hands-on experience developing responsive applications with <strong>React.js, Next.js, TypeScript, JavaScript, and Node.js</strong>, 
                 working with <strong>Java, Python, C, MySQL, and MongoDB</strong>, and applying structured software testing and API verification using 
                 <strong>Postman, Selenium, JUnit, TestNG, and Jira</strong>.
-              </p>
-
-              <p class="about-p">
-                As a quick learner with strong analytical problem-solving skills and community leadership experience, I am seeking 
-                <strong>internship or entry-level opportunities</strong> across software engineering, frontend/web development, quality assurance, 
-                UI/UX, or information systems teams where I can learn fast and deliver dependable products.
               </p>
 
               <!-- Personal Info List -->
@@ -616,6 +610,20 @@
 
           <div class="skill-card" data-category="frameworks">
             <div class="skill-card-top">
+              <div class="skill-icon sys-icon"><i class='bx bx-bar-chart-alt-2'></i></div>
+              <div class="skill-meta">
+                <h4>Power BI, Power Query &amp; DAX</h4>
+                <span class="skill-level">Proficient</span>
+              </div>
+            </div>
+            <p class="skill-desc">Interactive BI dashboards, data transformation, DAX measures, trend modeling, and KPI reporting.</p>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar" data-width="84%"></div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="frameworks">
+            <div class="skill-card-top">
               <div class="skill-icon brain-icon"><i class='bx bx-table'></i></div>
               <div class="skill-meta">
                 <h4>Figma, Excel &amp; Google Sheets</h4>
@@ -787,6 +795,7 @@
         <div class="project-filters" role="tablist">
           <button class="filter-btn active" data-filter="all">All Projects</button>
           <button class="filter-btn" data-filter="web">Web Development</button>
+          <button class="filter-btn" data-filter="data">Data &amp; BI</button>
           <button class="filter-btn" data-filter="cli">CLI &amp; Systems</button>
           <button class="filter-btn" data-filter="qa">QA &amp; Testing</button>
         </div>
@@ -828,7 +837,78 @@
             </div>
           </article>
 
-          <!-- Project 2: ShopEase E-Commerce Web App & Testing -->
+          <!-- Project 2: Retail Sales Performance Analysis Dashboard -->
+          <article class="project-card" data-category="data">
+            <div class="project-media">
+              <img src="powerbi.png" alt="Retail Sales Performance Analysis Power BI Dashboard" class="project-img" loading="lazy">
+              <div class="project-overlay">
+                <button class="quick-view-btn" data-modal="modal-powerbi" aria-label="Quick View Retail Sales Dashboard">
+                  <i class='bx bx-zoom-in'></i> Quick View
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="p-tag">Power BI</span>
+                <span class="p-tag">Power Query</span>
+                <span class="p-tag">DAX</span>
+                <span class="p-tag">Data Analytics</span>
+              </div>
+              <h3 class="project-title">Retail Sales Performance Analysis Dashboard</h3>
+              <p class="project-summary">
+                Interactive business intelligence dashboard built with Microsoft Power BI, Power Query, and DAX on the Sample Superstore dataset. 
+                Visualizes Total Sales ($2M), Profit ($286K), Orders (9,994), and Quantity (38K), alongside time-series trends, 
+                regional comparisons, product category breakdowns, and interactive filters.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/PoojaniGeehara/PowerBI-Retail-Sales-Dashboard" target="_blank" rel="noopener noreferrer" class="p-link" title="GitHub Repository">
+                  <i class='bx bxl-github'></i> Code
+                </a>
+                <button class="p-link details-trigger" data-modal="modal-powerbi">
+                  <i class='bx bx-info-circle'></i> Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: CalcFlow — Modern Interactive Calculator -->
+          <article class="project-card" data-category="web">
+            <div class="project-media default-project-bg">
+              <div class="project-code-preview">
+                <i class='bx bx-calculator project-hero-icon'></i>
+                <span class="preview-lang">HTML5 / CSS3 / Vanilla JS</span>
+              </div>
+              <div class="project-overlay">
+                <button class="quick-view-btn" data-modal="modal-calcflow" aria-label="Quick View CalcFlow Calculator">
+                  <i class='bx bx-zoom-in'></i> Quick View
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="p-tag">HTML5 / CSS3</span>
+                <span class="p-tag">Vanilla JS</span>
+                <span class="p-tag">Web Audio API</span>
+                <span class="p-tag">LocalStorage</span>
+              </div>
+              <h3 class="project-title">CalcFlow – Modern Interactive Calculator</h3>
+              <p class="project-summary">
+                Responsive, glassmorphic calculator web application built with HTML5, CSS3, and Vanilla JavaScript. Features real-time live result preview, 
+                floating-point precision correction, Web Audio API tactile feedback, persistent calculation history drawer, clipboard copy, 
+                dual dark/light themes, and full keyboard shortcut navigation.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/PoojaniGeehara/Calculator-Web-Application" target="_blank" rel="noopener noreferrer" class="p-link" title="GitHub Repository">
+                  <i class='bx bxl-github'></i> Code
+                </a>
+                <button class="p-link details-trigger" data-modal="modal-calcflow">
+                  <i class='bx bx-info-circle'></i> Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: ShopEase E-Commerce Web App & Testing -->
           <article class="project-card" data-category="web qa">
             <div class="project-media">
               <img src="pro2.PNG" alt="ShopEase E-Commerce Web Application and Testing Project" class="project-img" loading="lazy">
@@ -1320,10 +1400,9 @@
           <h3>Profile</h3>
           <p>
             Motivated undergraduate in Computing and Information Systems at Sabaragamuwa University of Sri Lanka with strong 
-            foundations across software engineering, frontend web development, databases, UI/UX design, and software quality assurance. 
+            foundations across software engineering, frontend web development, databases, data analytics, UI/UX design, and software quality assurance. 
             Experienced in building responsive applications with React.js, Next.js, TypeScript, JavaScript, and Node.js alongside Java, Python, 
-            MySQL, MongoDB, and structured testing tools. A quick learner with strong analytical and leadership skills, seeking internship 
-            opportunities to contribute to building and delivering dependable, user-centered software solutions.
+            MySQL, MongoDB, Microsoft Power BI, and structured testing tools.
           </p>
         </div>
 
@@ -1375,6 +1454,28 @@
 
           <div class="cv-item">
             <div class="cv-item-head">
+              <strong>Retail Sales Performance Analysis Dashboard</strong>
+              <span class="cv-date">2026</span>
+            </div>
+            <p class="cv-subtext">
+              <strong>Background:</strong> Developed an interactive retail business intelligence dashboard using Microsoft Power BI on the Sample Superstore dataset to analyze total sales ($2M), profit ($286K), orders (9,994), quantity (38K), time-series trends, regional sales, and product categories with dynamic filtering.<br>
+              <strong>Tech Stack:</strong> Microsoft Power BI, Power Query, DAX.
+            </p>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-item-head">
+              <strong>CalcFlow – Modern Interactive Calculator</strong>
+              <span class="cv-date">2026</span>
+            </div>
+            <p class="cv-subtext">
+              <strong>Background:</strong> Built a responsive glassmorphic calculator web application with real-time live result preview, floating-point precision correction, Web Audio API tactile key feedback, persistent calculation history in localStorage, dual dark/light themes, and full keyboard accessibility.<br>
+              <strong>Tech Stack:</strong> HTML5, CSS3, Vanilla JavaScript, Web Audio API, LocalStorage.
+            </p>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-item-head">
               <strong>Task Manager CLI Application</strong>
               <span class="cv-date">2025</span>
             </div>
@@ -1394,7 +1495,7 @@
             <div><strong>Databases:</strong> MongoDB, MySQL</div>
             <div><strong>Tools &amp; Frameworks:</strong> JUnit, Postman, Selenium, TestNG, Jira, IntelliJ IDEA, VS Code</div>
             <div><strong>Version Control:</strong> Git, GitHub</div>
-            <div><strong>Other:</strong> Figma, Microsoft Excel, Google Sheets</div>
+            <div><strong>Other:</strong> Microsoft Power BI, Power Query, DAX, Figma, Excel, Google Sheets</div>
           </div>
         </div>
 
@@ -1585,6 +1686,84 @@
           </a>
           <a href="https://poojanigeehara.github.io/PotfolioPW/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
             <i class='bx bx-link-external'></i> Live Preview
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5: Retail Sales Performance Analysis Dashboard -->
+  <div class="modal project-detail-modal" id="modal-powerbi" role="dialog" aria-modal="true">
+    <div class="modal-overlay"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>Retail Sales Performance Analysis Dashboard</h3>
+        <button class="modal-close" aria-label="Close modal"><i class='bx bx-x'></i></button>
+      </div>
+      <div class="modal-content">
+        <img src="powerbi.png" alt="Retail Sales Performance Analysis Dashboard Preview" class="modal-project-img">
+        <div class="modal-tags">
+          <span class="p-tag">Microsoft Power BI</span>
+          <span class="p-tag">Power Query</span>
+          <span class="p-tag">DAX</span>
+          <span class="p-tag">Sample Superstore</span>
+          <span class="p-tag">Data Analytics</span>
+        </div>
+        <h4>Project Overview</h4>
+        <p>
+          An interactive Retail Sales Performance Dashboard developed using Microsoft Power BI on the Sample Superstore dataset 
+          to analyze overall sales and profit performance, uncover trends over time, compare regional sales, and evaluate product categories 
+          to support data-driven business decisions.
+        </p>
+        <h4>Dashboard Features &amp; Objectives</h4>
+        <ul class="modal-features">
+          <li><i class='bx bx-check-circle'></i> <strong>Executive KPI Cards:</strong> Total Sales ($2M), Total Profit ($286K), Total Orders (9,994), and Total Quantity (38K).</li>
+          <li><i class='bx bx-check-circle'></i> <strong>Sales Trend &amp; Regional Analysis:</strong> Time-series order trends and regional comparisons across West, East, Central, and South.</li>
+          <li><i class='bx bx-check-circle'></i> <strong>Category &amp; Product Drilldown:</strong> Breakdown across Technology, Furniture, and Office Supplies with detailed product metrics.</li>
+          <li><i class='bx bx-check-circle'></i> <strong>Interactive Filters:</strong> Dynamic slicers by Region and Category powered by Power Query transformations and DAX measures.</li>
+        </ul>
+        <div class="modal-footer-links">
+          <a href="https://github.com/PoojaniGeehara/PowerBI-Retail-Sales-Dashboard" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i class='bx bxl-github'></i> View Repository
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 6: CalcFlow — Modern Interactive Calculator -->
+  <div class="modal project-detail-modal" id="modal-calcflow" role="dialog" aria-modal="true">
+    <div class="modal-overlay"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>CalcFlow – Modern Interactive Calculator</h3>
+        <button class="modal-close" aria-label="Close modal"><i class='bx bx-x'></i></button>
+      </div>
+      <div class="modal-content">
+        <div class="modal-tags">
+          <span class="p-tag">HTML5</span>
+          <span class="p-tag">CSS3</span>
+          <span class="p-tag">Vanilla JavaScript</span>
+          <span class="p-tag">Web Audio API</span>
+          <span class="p-tag">LocalStorage</span>
+          <span class="p-tag">ARIA Accessibility</span>
+        </div>
+        <h4>Project Overview</h4>
+        <p>
+          A sleek, responsive, and zero-dependency Calculator web application built with HTML5, CSS3, and Vanilla JavaScript. 
+          Designed with a modern glassmorphic interface, real-time expression evaluation, tactile audio synthesis, persistent calculation history, 
+          and complete keyboard navigation.
+        </p>
+        <h4>Key Features</h4>
+        <ul class="modal-features">
+          <li><i class='bx bx-check-circle'></i> <strong>Math Engine &amp; Precision:</strong> Core arithmetic (+, −, ×, ÷), safe division-by-zero handling, floating-point precision correction (e.g. 0.1 + 0.2 = 0.3), sign toggle (±), and context-aware percentage (%).</li>
+          <li><i class='bx bx-check-circle'></i> <strong>Live Preview &amp; History Drawer:</strong> Real-time pending result preview and a slide-in persistent calculation history drawer stored in localStorage with one-click recall.</li>
+          <li><i class='bx bx-check-circle'></i> <strong>Audio &amp; UX Polish:</strong> Native Web Audio API tactile key clicks (toggleable), Dark/Light theme persistence, clipboard copy, and dynamic display auto-scaling.</li>
+          <li><i class='bx bx-check-circle'></i> <strong>Keyboard &amp; Accessibility:</strong> Full keyboard shortcuts (digits, operators, Enter/=, Backspace, Escape/C, N/F9, H, ?) with ARIA live announcements.</li>
+        </ul>
+        <div class="modal-footer-links">
+          <a href="https://github.com/PoojaniGeehara/Calculator-Web-Application" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i class='bx bxl-github'></i> View Repository
           </a>
         </div>
       </div>

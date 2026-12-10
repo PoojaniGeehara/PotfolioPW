@@ -179,9 +179,9 @@ document.addEventListener('DOMContentLoaded', () => {
       strings: [
         'Software & Web Development',
         'Frontend Engineering (React / Next.js)',
+        'Data Analytics & Power BI',
         'Software Quality & Reliability',
-        'UI/UX & User-Centered Design',
-        'Databases & Systems Problem Solving'
+        'UI/UX & User-Centered Design'
       ],
       typeSpeed: 55,
       backSpeed: 30,
